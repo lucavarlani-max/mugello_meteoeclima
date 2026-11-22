@@ -1,8 +1,9 @@
 /* Mugello Meteo & Clima - service worker */
-const CACHE = 'mmc-v109';
+const CACHE = 'mmc-v110';
 const SHELL = [
   './',
   './index.html',
+  './media/cover-home.jpg',
   './menu.js',
   './tema.js',
   './contatti.js',
