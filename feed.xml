@@ -6,7 +6,31 @@
     <atom:link href="https://lucavarlani-max.github.io/mugello_meteoeclima/feed.xml" rel="self" type="application/rss+xml"/>
     <description>La rassegna quotidiana di meteo, clima e curiosità dal Mugello e dal mondo.</description>
     <language>it-it</language>
-    <lastBuildDate>Tue, 17 Nov 2026 07:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 20 Nov 2026 07:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Dopo la burrasca, il freddo: venerdì massime sotto i 9 °C sul crinale del Mugello</title>
+      <link>https://lucavarlani-max.github.io/mugello_meteoeclima/notizie.html#n-2026-11-20</link>
+      <guid isPermaLink="true">https://lucavarlani-max.github.io/mugello_meteoeclima/notizie.html#n-2026-11-20</guid>
+      <pubDate>Fri, 20 Nov 2026 07:00:00 +0000</pubDate>
+      <category>mugello</category>
+      <description><![CDATA[<p><b>Dopo la burrasca, il freddo: venerdì massime sotto i 9 °C sul crinale del Mugello</b>. Venerdì 20 novembre sul crinale le massime sono scese a 7,6 °C a Montegiovi, 7,8 alla Consuma, 8,0 alla Futa e 8,4 al Giogo, circa 5 gradi meno di giovedì; la minima più bassa è stata di 5,6 °C a Montegiovi. A Borgo San Lorenzo si sono registrati 16,6 °C di massima e 10,1 di minima (18,9 e 11,2 giovedì). Piove poco (2,4 mm a Barco e alla Futa), ma il vento resta sostenuto: 77,1 km/h a Montegiovi, 65,9 al Giogo.</p><p><b>Il numero del giorno: 7,6 °C</b>. La massima di venerdì 20 novembre a Montegiovi (722 m), la più bassa fra le otto stazioni in montagna intorno al Mugello: giovedì era di 12,5 °C.</p><ul><li>I fiumi del Mugello dopo la pioggia: nessun idrometro vicino alle soglie</li></ul>]]></description>
+    </item>
+    <item>
+      <title>Giovedì di pioggia e vento sul crinale: 52,8 mm alla Futa e raffiche a 90 km/h al Giogo</title>
+      <link>https://lucavarlani-max.github.io/mugello_meteoeclima/notizie.html#n-2026-11-19</link>
+      <guid isPermaLink="true">https://lucavarlani-max.github.io/mugello_meteoeclima/notizie.html#n-2026-11-19</guid>
+      <pubDate>Thu, 19 Nov 2026 07:00:00 +0000</pubDate>
+      <category>temporali</category>
+      <description><![CDATA[<p><b>Giovedì di pioggia e vento sul crinale: 52,8 mm alla Futa e raffiche a 90 km/h al Giogo</b>. Giovedì 19 novembre le stazioni in montagna intorno al Mugello hanno raccolto 52,8 mm al Passo della Futa, 49,3 a Monte di Fò, 43,3 a Barco, 30,1 al Passo del Giogo e 26,3 a Bibbiana. Il vento è stato forte: 89,6 km/h al Giogo e 121,3 km/h a Montegiovi. Nel pomeriggio le temperature sono rimaste miti (massime fra 12 e 15 °C), poi il tempo è migliorato. Alle 19:05 la Sieve a Fornacina era a 1,78 metri, sotto la soglia di attenzione di 3,5.</p><p><b>Il numero del giorno: 52,8 mm</b>. La pioggia caduta giovedì 19 novembre al Passo della Futa (963 m): la più abbondante fra le otto stazioni in montagna intorno al Mugello.</p><ul><li>Kilauea: attesa per l'episodio 57, finestra prevista fra il 17 e il 22 novembre</li></ul>]]></description>
+    </item>
+    <item>
+      <title>Mercoledì 20 °C a Borgo San Lorenzo; per giovedì allerta gialla sul Mugello</title>
+      <link>https://lucavarlani-max.github.io/mugello_meteoeclima/notizie.html#n-2026-11-18</link>
+      <guid isPermaLink="true">https://lucavarlani-max.github.io/mugello_meteoeclima/notizie.html#n-2026-11-18</guid>
+      <pubDate>Wed, 18 Nov 2026 07:00:00 +0000</pubDate>
+      <category>mugello</category>
+      <description><![CDATA[<p><b>Mercoledì 20 °C a Borgo San Lorenzo; per giovedì allerta gialla sul Mugello</b>. Mercoledì 18 novembre a Borgo San Lorenzo la massima è stata di 20,0 °C e la minima di 14,6 °C, contro i 17,5 e i 12,9 °C del giorno prima. Sul crinale la giornata è stata asciutta e mite, con massime fra 11 e 14,5 °C: il Passo della Futa ha raccolto appena 1,4 mm di pioggia. Per giovedì 19 il Centro Funzionale ha previsto un'allerta gialla sul Mugello-Val di Sieve per rischio idrogeologico e idraulico del reticolo minore, dalle 00:00 alle 23:59.</p><p><b>Il numero del giorno: 20,0 °C</b>. La massima di mercoledì 18 novembre a Borgo San Lorenzo, la più alta degli ultimi giorni: martedì era di 17,5 °C.</p><ul><li>COP31: i negoziati tecnici ad Antalya vanno verso le conclusioni</li></ul>]]></description>
+    </item>
     <item>
       <title>Martedì di libeccio: raffiche a 71,6 km/h a Montegiovi, ma niente allerta sul Mugello</title>
       <link>https://lucavarlani-max.github.io/mugello_meteoeclima/notizie.html#n-2026-11-17</link>
@@ -142,30 +166,6 @@
       <pubDate>Tue, 27 Oct 2026 07:00:00 +0000</pubDate>
       <category>uragani</category>
       <description><![CDATA[<p><b>Arnab, ciclone molto severo verso la costa dell'Andhra Pradesh</b>. Nel Golfo del Bengala il ciclone Arnab dovrebbe toccare terra la mattina del 28 ottobre fra Bapatla e Visakhapatnam, vicino a Yanam, come ciclone molto severo con venti sostenuti di 115–125 km/h e raffiche fino a 140; piogge estreme su Andhra Pradesh e Odisha e divieto di pesca fino al 29.</p><p><b>Il numero del giorno: 1–1,5 m</b>. L'onda di tempesta prevista dall'IMD sopra la marea astronomica sulle coste basse dell'Andhra Pradesh, più alta fra East Godavari e Kakinada.</p><ul><li>Eolie, lo sciame rallenta</li><li>Come ha funzionato l'allerta maremoto</li><li>Champi, ora tempesta tropicale, verso Cina e Giappone</li><li>Kīlauea, il 56° episodio atteso fra il 31 ottobre e il 6 novembre</li><li>Martedì sole e nebbie nelle valli</li></ul>]]></description>
-    </item>
-    <item>
-      <title>Eolie, la sequenza supera le 150 scosse: il terremoto più forte dal 1980 nell'area</title>
-      <link>https://lucavarlani-max.github.io/mugello_meteoeclima/notizie.html#n-2026-10-26</link>
-      <guid isPermaLink="true">https://lucavarlani-max.github.io/mugello_meteoeclima/notizie.html#n-2026-10-26</guid>
-      <pubDate>Mon, 26 Oct 2026 07:00:00 +0000</pubDate>
-      <category>terremoti</category>
-      <description><![CDATA[<p><b>Eolie, la sequenza supera le 150 scosse: il terremoto più forte dal 1980 nell'area</b>. Dopo la scossa Mw 5,5 del 23 ottobre l'INGV ha contato 154 eventi fino alle 18 del 24, quattro di magnitudo 4 o più e due di 5 o più. Nella zona non si registrava un terremoto così forte dal 28 maggio 1980; l'INGV esclude legami con il vulcano sottomarino Marsili. Domenica la scossa maggiore è stata di magnitudo 3,4: la sequenza è in calo.</p><p><b>Il numero del giorno: 154</b>. Gli eventi sismici registrati dall'INGV dopo la scossa principale nel Tirreno meridionale, fino alle 18 del 24 ottobre.</p><ul><li>Vanuatu, magnitudo 6,9 e allerta tsunami revocata</li><li>Champi sfiora Taiwan: un morto e centinaia di feriti</li><li>Vance, categoria 2 al largo del Messico</li><li>Onu: l'obiettivo di 1,5 °C non è più alla portata</li><li>Etna e Stromboli, bollettini del 20 ottobre</li><li>Primo freddo e nebbie nelle valli</li></ul>]]></description>
-    </item>
-    <item>
-      <title>Terremoto Mw 5,5 nel Tirreno meridionale, allerta maremoto poi revocata</title>
-      <link>https://lucavarlani-max.github.io/mugello_meteoeclima/notizie.html#n-2026-10-23</link>
-      <guid isPermaLink="true">https://lucavarlani-max.github.io/mugello_meteoeclima/notizie.html#n-2026-10-23</guid>
-      <pubDate>Fri, 23 Oct 2026 07:00:00 +0000</pubDate>
-      <category>terremoti</category>
-      <description><![CDATA[<p><b>Terremoto Mw 5,5 nel Tirreno meridionale, allerta maremoto poi revocata</b>. Alle 12:19 del 23 ottobre, a nord-ovest delle Eolie, una scossa Mw 5,5 (prima stima ML 5,0) a circa 9 km di profondità, avvertita a Palermo, Messina, Trapani e nelle isole. L'allerta tsunami di livello Advisory delle 12:29 è stata revocata alle 13:22 perché i mareografi non hanno visto variazioni; a Palermo lezioni sospese e scuole evacuate, nessun danno segnalato.</p><p><b>Il numero del giorno: 5,5</b>. La magnitudo momento del terremoto avvenuto a nord-ovest delle Eolie alle 12:19 del 23 ottobre, secondo l'INGV (la prima stima era ML 5,0).</p><ul><li>Una sequenza di oltre 60 scosse</li><li>Vance, uragano al largo del Messico</li><li>Champi, piogge forti su Batanes</li><li>Torna il maltempo sulla Toscana nord-occidentale</li><li>Una CME in arrivo, possibile tempesta geomagnetica</li></ul>]]></description>
-    </item>
-    <item>
-      <title>2026 anno più caldo? Berkeley Earth dice 96%, altri sono più prudenti</title>
-      <link>https://lucavarlani-max.github.io/mugello_meteoeclima/notizie.html#n-2026-10-22</link>
-      <guid isPermaLink="true">https://lucavarlani-max.github.io/mugello_meteoeclima/notizie.html#n-2026-10-22</guid>
-      <pubDate>Thu, 22 Oct 2026 07:00:00 +0000</pubDate>
-      <category>clima</category>
-      <description><![CDATA[<p><b>2026 anno più caldo? Berkeley Earth dice 96%, altri sono più prudenti</b>. Dopo un settembre 2026 secondo più caldo mai registrato (1,65 °C sopra l'era preindustriale) e con gli oceani da record, Berkeley Earth stima circa il 96% di probabilità che il 2026 sia l'anno più caldo; la NASA e Zeke Hausfather indicano invece il primo o il secondo posto, con un record quasi certo nel 2027.</p><p><b>Il numero del giorno: 96%</b>. La probabilità, secondo Berkeley Earth, che il 2026 diventi l'anno più caldo mai registrato; un mese fa era circa il 93%.</p><ul><li>Ultime piogge, poi il Maestrale</li><li>Tempesta geomagnetica minore nella notte</li><li>Taiwan si prepara a Champi</li><li>Sakurajima, esplosioni quasi quotidiane</li></ul>]]></description>
     </item>
   </channel>
 </rss>

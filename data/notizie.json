@@ -1,7 +1,113 @@
 {
  "testata": "Terra & Cielo",
- "aggiornato": "2026-11-17",
+ "aggiornato": "2026-11-20",
  "numeri": [
+  {
+   "data": "2026-11-20",
+   "apertura": {
+    "cat": "mugello",
+    "titolo": "Dopo la burrasca, il freddo: venerdì massime sotto i 9 °C sul crinale del Mugello",
+    "testo": "Venerdì 20 novembre sul crinale le massime sono scese a 7,6 °C a Montegiovi, 7,8 alla Consuma, 8,0 alla Futa e 8,4 al Giogo, circa 5 gradi meno di giovedì; la minima più bassa è stata di 5,6 °C a Montegiovi. A Borgo San Lorenzo si sono registrati 16,6 °C di massima e 10,1 di minima (18,9 e 11,2 giovedì). Piove poco (2,4 mm a Barco e alla Futa), ma il vento resta sostenuto: 77,1 km/h a Montegiovi, 65,9 al Giogo.",
+    "fonte": "Stazioni in montagna · Serie di Borgo San Lorenzo",
+    "url": "https://lucavarlani-max.github.io/mugello_meteoeclima/stazioni-montagna.html",
+    "foto": "bilancino"
+   },
+   "numero": {
+    "valore": "7,6 °C",
+    "testo": "La massima di venerdì 20 novembre a Montegiovi (722 m), la più bassa fra le otto stazioni in montagna intorno al Mugello: giovedì era di 12,5 °C."
+   },
+   "storie": [
+    {
+     "cat": "mugello",
+     "titolo": "I fiumi del Mugello dopo la pioggia: nessun idrometro vicino alle soglie",
+     "testo": "Nei dati disponibili dalla sera di giovedì 19 novembre i livelli più alti sono stati 1,78 metri per la Sieve a Fornacina (soglia di attenzione 3,5), 1,38 per la Carza a San Piero a Sieve (2,8), 1,28 per il Santerno a Coniale di Firenzuola (3,0), 1,10 per la Sieve a Dicomano (2,5) e 0,47 per il Lamone a Marradi (1,2). Su tutte le stazioni lo stato è rimasto «normale».",
+     "fonte": "Idrometri · Centro Funzionale Regione Toscana",
+     "url": "https://lucavarlani-max.github.io/mugello_meteoeclima/radar.html#fiumi"
+    }
+   ],
+   "rubriche": [
+    {
+     "tipo": "mugello",
+     "testo": "Venerdì 20 novembre: aria più fredda sul crinale, con minime di 5,6–8 °C e massime di 8–10 °C; a Borgo San Lorenzo 10,1 °C di minima e 16,6 di massima. Vento ancora forte sui passi, pioggia debole.",
+     "fonte": "Stazioni in montagna · Serie di Borgo San Lorenzo"
+    },
+    {
+     "tipo": "almanacco",
+     "testo": "Oggi a Borgo San Lorenzo il Sole sorge alle 7:16 e tramonta alle 16:45, circa 9 ore e 29 minuti di luce, circa 2 minuti meno di ieri. La Luna è una gibbosa crescente, illuminata per circa l'80%; la Luna piena è martedì 24 novembre."
+    }
+   ]
+  },
+  {
+   "data": "2026-11-19",
+   "apertura": {
+    "cat": "temporali",
+    "titolo": "Giovedì di pioggia e vento sul crinale: 52,8 mm alla Futa e raffiche a 90 km/h al Giogo",
+    "testo": "Giovedì 19 novembre le stazioni in montagna intorno al Mugello hanno raccolto 52,8 mm al Passo della Futa, 49,3 a Monte di Fò, 43,3 a Barco, 30,1 al Passo del Giogo e 26,3 a Bibbiana. Il vento è stato forte: 89,6 km/h al Giogo e 121,3 km/h a Montegiovi. Nel pomeriggio le temperature sono rimaste miti (massime fra 12 e 15 °C), poi il tempo è migliorato. Alle 19:05 la Sieve a Fornacina era a 1,78 metri, sotto la soglia di attenzione di 3,5.",
+    "fonte": "Stazioni in montagna · Idrometri Centro Funzionale Regione Toscana · Mugello Meteo & Clima",
+    "url": "https://lucavarlani-max.github.io/mugello_meteoeclima/stazioni-montagna.html",
+    "foto": "fulmine"
+   },
+   "numero": {
+    "valore": "52,8 mm",
+    "testo": "La pioggia caduta giovedì 19 novembre al Passo della Futa (963 m): la più abbondante fra le otto stazioni in montagna intorno al Mugello."
+   },
+   "storie": [
+    {
+     "cat": "vulcani",
+     "titolo": "Kilauea: attesa per l'episodio 57, finestra prevista fra il 17 e il 22 novembre",
+     "testo": "Dopo l'episodio 56 del 5 novembre, con fontane di lava alte circa 200 metri per sei ore, l'Osservatorio vulcanologico delle Hawaii (USGS) indicava per il prossimo episodio una finestra fra il 17 e il 22 novembre, con il livello di allerta sul vulcano a ADVISORY. Al 19 novembre non risultava segnalato l'inizio del nuovo episodio; la finestra può spostarsi.",
+     "fonte": "Watchers · USGS Hawaiian Volcano Observatory",
+     "url": "https://watchers.news/epicenter/kilaueas-north-vent-threw-lava-about-660-feet-200-m-high-for-six-hours-on-5-november-2026-the-summit-is-now-reinflating-with-the-next-episode-forecast-for-16-to-21-november/",
+     "foto": "kilauea1"
+    }
+   ],
+   "rubriche": [
+    {
+     "tipo": "mugello",
+     "testo": "Giovedì 19 novembre: giornata piovosa e ventosa sul crinale, con minime di 7,5–9 °C e massime di 12–15 °C; a Borgo San Lorenzo 18,9 °C di massima e 11,2 °C di minima. Dalla sera il tempo migliora.",
+     "fonte": "Stazioni in montagna · Serie di Borgo San Lorenzo"
+    },
+    {
+     "tipo": "almanacco",
+     "testo": "Oggi a Borgo San Lorenzo il Sole sorge alle 7:15 e tramonta alle 16:46, circa 9 ore e 31 minuti di luce, circa 2 minuti meno di ieri. La Luna è una gibbosa crescente, illuminata per circa il 70%; la Luna piena è martedì 24 novembre."
+    }
+   ]
+  },
+  {
+   "data": "2026-11-18",
+   "apertura": {
+    "cat": "mugello",
+    "titolo": "Mercoledì 20 °C a Borgo San Lorenzo; per giovedì allerta gialla sul Mugello",
+    "testo": "Mercoledì 18 novembre a Borgo San Lorenzo la massima è stata di 20,0 °C e la minima di 14,6 °C, contro i 17,5 e i 12,9 °C del giorno prima. Sul crinale la giornata è stata asciutta e mite, con massime fra 11 e 14,5 °C: il Passo della Futa ha raccolto appena 1,4 mm di pioggia. Per giovedì 19 il Centro Funzionale ha previsto un'allerta gialla sul Mugello-Val di Sieve per rischio idrogeologico e idraulico del reticolo minore, dalle 00:00 alle 23:59.",
+    "fonte": "Serie di Borgo San Lorenzo (SIR e Centro Funzionale Regione Toscana) · Bollettino di valutazione delle criticità",
+    "url": "https://www.cfr.toscana.it/index.php?IDS=2&IDSS=76",
+    "foto": "bilancino"
+   },
+   "numero": {
+    "valore": "20,0 °C",
+    "testo": "La massima di mercoledì 18 novembre a Borgo San Lorenzo, la più alta degli ultimi giorni: martedì era di 17,5 °C."
+   },
+   "storie": [
+    {
+     "cat": "clima",
+     "titolo": "COP31: i negoziati tecnici ad Antalya vanno verso le conclusioni",
+     "testo": "Mercoledì 18 novembre, a due giorni dalla chiusura prevista per il 20, ad Antalya proseguivano i negoziati tecnici su mitigazione, adattamento, finanza, tecnologia e Action for Climate Empowerment. L'esito finale non è ancora noto: la Turchia ospita la conferenza e presiede l'Action Agenda, mentre l'Australia guida i negoziati formali.",
+     "fonte": "Earth Negotiations Bulletin · IISD",
+     "url": "https://enb.iisd.org/fr/antalya-un-climate-change-conference-cop31-daily-report-18nov2026"
+    }
+   ],
+   "rubriche": [
+    {
+     "tipo": "mugello",
+     "testo": "Mercoledì 18 novembre: giornata asciutta sul crinale, con minime di 9–12 °C e massime di 11–14,5 °C, e calma di vento prima del peggioramento di giovedì.",
+     "fonte": "Stazioni in montagna · Centro Funzionale Regione Toscana"
+    },
+    {
+     "tipo": "almanacco",
+     "testo": "Oggi a Borgo San Lorenzo il Sole sorge alle 7:14 e tramonta alle 16:47, circa 9 ore e 33 minuti di luce, circa 3 minuti meno di ieri. La Luna è una gibbosa crescente, illuminata per circa il 60%; la Luna piena è martedì 24 novembre."
+    }
+   ]
+  },
   {
    "data": "2026-11-17",
    "apertura": {
