@@ -1,0 +1,45 @@
+name: Aggiorna idrometri (livelli dei fiumi e storico)
+
+# Legge i livelli dei fiumi del Mugello dal Centro Funzionale Regione Toscana e li aggiunge allo storico
+# (data/idrometri.json e data/idrometri-storico.json). Workflow a parte, leggero, per avere più letture al giorno:
+# GitHub rimanda o salta le esecuzioni programmate nei momenti di carico, quindi due orari "dispari" a metà ora.
+on:
+  schedule:
+    - cron: "22,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: idrometri
+  cancel-in-progress: false
+
+jobs:
+  idrometri:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Aggiorna idrometri e storico
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3; do
+            python scripts/fetch_idro.py
+            git add data/idrometri.json data/idrometri-storico.json
+            if git diff --cached --quiet; then echo "nessuna variazione"; exit 0; fi
+            git commit -m "dati: idrometri"
+            if git push; then exit 0; fi
+            # main è cambiato nel frattempo: si riparte dall'ultima versione e si rilegge (lo storico si accoda, nessun conflitto)
+            git fetch origin main
+            git reset --hard origin/main
+          done
+          echo "push non riuscito dopo 3 tentativi" >&2
+          exit 1

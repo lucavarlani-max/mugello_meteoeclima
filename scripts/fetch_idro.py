@@ -26,6 +26,9 @@ STAZIONI = {                      # codice -> nome mostrato (in ordine da monte 
     "TOS30250000": "Lamone a Marradi",          # idrometro "Marradi (RADIO)", zona R2; stessi dati di RiverApp
 }
 ORE_STORICO = 48
+STORICO = os.path.join(HERE, "data", "idrometri-storico.json")
+GIORNI_PIENI = 7          # nell'archivio: ultime letture tutte tenute, poi una all'ora (il massimo) fino a GIORNI_ARCHIVIO
+GIORNI_ARCHIVIO = 30
 ROMA = ZoneInfo("Europe/Rome")   # l'Action gira in UTC, il CFR usa l'ora italiana
 
 
@@ -84,6 +87,38 @@ def leggi():
     return out
 
 
+def aggiorna_storico(stazioni):
+    """Archivio più lungo dei livelli (data/idrometri-storico.json): si aggiunge a ogni lettura, senza duplicati.
+    Le ultime GIORNI_PIENI giornate restano con tutte le letture; più indietro si tiene una lettura all'ora
+    (la più alta, per non perdere i picchi); oltre GIORNI_ARCHIVIO si scarta."""
+    try:
+        prec = json.load(open(STORICO, encoding="utf-8")).get("stazioni", {})
+    except Exception:
+        prec = {}
+    ora = adesso()
+    pieni = (ora - datetime.timedelta(days=GIORNI_PIENI)).isoformat(timespec="minutes")
+    limite = (ora - datetime.timedelta(days=GIORNI_ARCHIVIO)).isoformat(timespec="minutes")
+    out = {}
+    for s in stazioni:
+        pts = {p[0]: p[1] for p in prec.get(s["id"], []) if len(p) == 2}
+        for p in s.get("storia", []):
+            pts[p[0]] = p[1]
+        vecchi, recenti = {}, []
+        for t in sorted(pts):
+            if t < limite:
+                continue
+            if t >= pieni:
+                recenti.append([t, pts[t]])
+            else:                                   # una lettura all'ora: la più alta
+                h = t[:13]
+                if h not in vecchi or pts[t] > vecchi[h][1]:
+                    vecchi[h] = [t, pts[t]]
+        out[s["id"]] = sorted(vecchi.values()) + recenti
+    with open(STORICO, "w", encoding="utf-8") as f:
+        json.dump({"aggiornato": ora.isoformat(timespec="minutes"), "fonte": "Centro Funzionale Regione Toscana",
+                   "stazioni": out}, f, ensure_ascii=False, separators=(",", ":"))
+
+
 def main():
     try:
         prev = json.load(open(OUT, encoding="utf-8"))
@@ -112,6 +147,7 @@ def main():
         json.dump({"aggiornato": adesso().isoformat(timespec="minutes"),
                    "fonte": "Centro Funzionale Regione Toscana", "stazioni": stazioni},
                   f, ensure_ascii=False, separators=(",", ":"))
+    aggiorna_storico(stazioni)
     print(f"idrometri: {len(stazioni)} stazioni", [f'{s["nome"]} {s["livello"]}' for s in stazioni])
 
 

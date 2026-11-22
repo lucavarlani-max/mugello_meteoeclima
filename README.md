@@ -22,8 +22,8 @@ Sito statico su GitHub Pages. Il file principale è `index.html` (foto e codice 
 - **Radar e dati** (`radar.html`, voce "Radar & dati" del menu) — riquadri "Adesso sul
   Mugello" (allerta, pioggia, temporali, fiumi, aria, terremoti); mappe Windy radar/satellite/
   previsione pioggia/vento; pioggia nelle prossime 2 ore ogni 15 minuti per comune (Open-Meteo);
-  mappa fulmini Blitzortung e temporali previsti; 5 idrometri del Mugello con soglie e grafico
-  48 ore (`data/idrometri.json`, aggiornato dall'Action) e Bilancino; aria, pollini e UV;
+  mappa fulmini Blitzortung e temporali previsti; idrometri del Mugello con soglie e grafico
+  a 48 ore, 7 o 30 giorni (`data/idrometri.json` e `data/idrometri-storico.json`, aggiornati dal workflow `idrometri.yml`) e Bilancino; aria, pollini e UV;
   terremoti INGV degli ultimi 30 giorni. Si aggiorna da sola ogni 5 minuti.
   **Carte sinottiche** disegnate dal sito (`sinottica.js`): geopotenziale 500 hPa con isobare,
   temperatura 850 hPa con geopotenziale, pressione al suolo con A/B, sull'Europa in proiezione
@@ -315,7 +315,7 @@ scripts/fetch_previsioni.py    aggiorna data/previsioni.json (Google Weather API
 scripts/fetch_fiumi.py         aggiorna data/fiumi.json
 scripts/fetch_allerta.py       aggiorna data/allerta.json
 scripts/fetch_termo.py         aggiorna data/termo.json e data/termo_storico.json
-scripts/fetch_idro.py          aggiorna data/idrometri.json (livelli + storico 48 ore)
+scripts/fetch_idro.py          aggiorna data/idrometri.json (livelli + storico 48 ore) e data/idrometri-storico.json (30 giorni)
 scripts/fetch_sinottica.py     aggiorna data/sinottica.json (carte sinottiche, ogni 6 ore)
 scripts/fetch_estremi.py       aggiorna data/estremi.json (estremi meteo nel mondo, da OGIMET)
 scripts/build_serie.py         prepara i dati di una stazione centenaria (data/serie/<slug>.csv/.json)
