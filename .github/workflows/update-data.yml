@@ -55,8 +55,7 @@ jobs:
       - name: Aggiorna serie di Borgo S. Lorenzo (CFR)
         run: python scripts/fetch_bsl.py
 
-      - name: Aggiorna idrometri Mugello (CFR)
-        run: python scripts/fetch_idro.py
+      # gli idrometri (e il loro storico) si aggiornano nel workflow dedicato idrometri.yml, più leggero e più frequente
 
       - name: Aggiorna pluviometri Mugello per la verifica dei modelli (CFR, ogni 3 ore)
         continue-on-error: true
