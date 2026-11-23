@@ -1,15 +1,15 @@
 {
-  "aggiornato": "2026-11-23T02:36",
+  "aggiornato": "2026-11-23T11:15",
   "sieve": {
     "nome": "Sieve a Fornacina",
-    "livello_m": 1.18,
+    "livello_m": 1.01,
     "stato": "normale",
-    "ora": "23/11 03.25"
+    "ora": "23/11 12.05"
   },
   "bilancino": {
-    "data": "16/11/2026",
-    "quota_m_slm": 246.0,
-    "volume_mmc": 44.0,
+    "data": "23/11/2026",
+    "quota_m_slm": 248.0,
+    "volume_mmc": 51.0,
     "fonte": "Publiacqua",
     "arrotondato": true
   }
