@@ -132,7 +132,7 @@ Sito statico su GitHub Pages. Il file principale è `index.html` (foto e codice 
   corretto con lo scarto mensile. I dati sono in `data/borgo-serie-lunghe.json`, rigenerato da
   `scripts/build_borgo_serie.py` dall'archivio `data/sir/` (con lo scarto mensile ricalcolato e i giorni con massima
   più bassa della minima scartati).
-- **Contatti** (`contatti.js`) — in fondo a ogni pagina, sopra il piè di pagina, la sezione «Contatti» con Facebook,
+- **Contatti** (`contatti.js`) — in fondo a ogni pagina, sopra il piè di pagina, la sezione «Contatti» con la pagina Facebook del sito,
   Instagram, LinkedIn ed email (l'indirizzo si compone al caricamento, non compare intero nel codice). Si carica da
   `menu.js` nelle pagine interne e direttamente in `index.html`; i contatti si cambiano solo in `contatti.js`.
 - **Archivio SIR automatico** (Action `sir-archivio.yml`, ogni mattina): `fetch_sir_storico.py --mugello --pluvio9
