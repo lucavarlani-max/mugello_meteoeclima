@@ -2,7 +2,7 @@
 
 Kit pronto per creare la pagina. Immagini in questa cartella:
 
-- `profilo-720.png` — immagine del profilo (720×720, Facebook la ritaglia a cerchio: il logo resta dentro)
+- `profilo-720.png` — immagine del profilo (720×720): il logo del sito con il nome della pagina, pensata per il ritaglio a cerchio di Facebook
 - `copertina-1640x856.jpg` — immagine di copertina (testo nella fascia centrale, sicura sia da computer sia da telefono)
 
 ## Dati della pagina
