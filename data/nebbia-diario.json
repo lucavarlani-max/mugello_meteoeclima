@@ -3357,6 +3357,31 @@
    "contrasto": 0.465,
    "contrasto_sfondo": 0.279,
    "foto": "reports/nebbia/2026-11-23.jpg"
+  },
+  "2026-11-24": {
+   "nebbia": null,
+   "previsione_sera": {
+    "v": 3,
+    "scarto_min": 0.0,
+    "vento_medio": 0.3,
+    "nuvole_medie": 99,
+    "ore_soglie": 0,
+    "ore": 13,
+    "alba": "07:20",
+    "scarto_alba": 0.0,
+    "vento_alba": 0.3,
+    "dp_alba": 5.2,
+    "nuvole_alte": 19,
+    "nubi_basse_alba": 100,
+    "ur_alba": 100,
+    "suolo_alba": 0.342,
+    "inv850_alba": -1.4,
+    "blh_alba": 20,
+    "pressione": 1022,
+    "crossover": -2.6,
+    "pioggia_24h": 0.0,
+    "emessa": "2026-11-23T15:24"
+   }
   }
  }
 }
