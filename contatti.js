@@ -6,7 +6,7 @@
   if(document.querySelector(".mmc-contatti")) return;
   const utente="luca.varlani", dominio="gmail.com", email=utente+"@"+dominio;
   const SOCIAL=[
-    ["Facebook","https://www.facebook.com/lucava75",
+    ["Facebook","https://www.facebook.com/profile.php?id=61590463528255",
      '<path d="M14 8.5V6.8c0-.8.5-1 .9-1H17V2.1L14 2c-3.3 0-4 2.4-4 4v2.5H8v3.8h2V22h4v-9.7h2.8l.4-3.8H14z"/>'],
     ["Instagram","https://www.instagram.com/lucava75/",
      '<rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3"/>'],
@@ -36,7 +36,7 @@
   sez.className="mmc-contatti"; sez.id="contatti"; sez.setAttribute("aria-labelledby","mmc-contatti-t");
   sez.innerHTML=`<div class="in"><div class="tx"><h2 id="mmc-contatti-t">Contatti</h2>
     <p>Domande, segnalazioni o dati da condividere? Scrivimi o seguimi sui social. — Luca Varlani</p></div>
-    <div class="lk">${SOCIAL.map(([n,u,ic])=>`<a href="${u}"${u.startsWith("mailto:")?"":` target="_blank" rel="noopener me"`} aria-label="${n==="Email"?"Scrivi a "+email:n+" di Luca Varlani"}"><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg>${n==="Email"?email:n}</a>`).join("")}</div></div>`;
+    <div class="lk">${SOCIAL.map(([n,u,ic])=>`<a href="${u}"${u.startsWith("mailto:")?"":` target="_blank" rel="noopener me"`} aria-label="${n==="Email"?"Scrivi a "+email:n==="Facebook"?"Pagina Facebook di Mugello Meteo &amp; Clima":n+" di Luca Varlani"}"><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg>${n==="Email"?email:n}</a>`).join("")}</div></div>`;
   function monta(){
     // subito sopra il piè di pagina; se la pagina non ne ha uno, in fondo
     const piede=document.querySelector("body > footer, footer.foot, body > .foot, footer");
