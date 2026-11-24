@@ -3450,12 +3450,12 @@
     "nubi_basse_alba": 100,
     "ur_alba": 98,
     "suolo_alba": 0.334,
-    "inv850_alba": -5.9,
+    "inv850_alba": -6.0,
     "blh_alba": 35,
     "pressione": 1020,
-    "crossover": 0.3,
-    "pioggia_24h": 0.5,
-    "emessa": "2026-11-24T15:46"
+    "crossover": 0.6,
+    "pioggia_24h": 0.4,
+    "emessa": "2026-11-24T16:21"
    }
   }
  }
