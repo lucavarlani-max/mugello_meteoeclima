@@ -3444,10 +3444,10 @@
     "ore": 13,
     "alba": "07:21",
     "scarto_alba": 0.3,
-    "vento_alba": 0.5,
+    "vento_alba": 0.4,
     "dp_alba": 8.6,
-    "nuvole_alte": 100,
-    "nubi_basse_alba": 100,
+    "nuvole_alte": 99,
+    "nubi_basse_alba": 98,
     "ur_alba": 98,
     "suolo_alba": 0.334,
     "inv850_alba": -6.0,
@@ -3455,7 +3455,7 @@
     "pressione": 1020,
     "crossover": 0.6,
     "pioggia_24h": 0.4,
-    "emessa": "2026-11-24T16:21"
+    "emessa": "2026-11-24T16:58"
    }
   }
  }
