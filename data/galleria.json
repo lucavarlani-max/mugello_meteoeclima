@@ -2,6 +2,15 @@
  "nota": "Foto scelte dalle webcam del Mugello (scripts/webcam_scatti.py).",
  "foto": [
   {
+   "file": "reports/webcam/galleria/2026-11-22-tramonto-valle-del-diaterna.jpg",
+   "data": "2026-11-22",
+   "momento": "tramonto",
+   "categoria": "tramonto",
+   "webcam": "Valle del Diaterna (770 m)",
+   "fonte": "FirenzeMeteo",
+   "link": "https://www.firenzemeteo.it/webcam/appennino/toscana/"
+  },
+  {
    "file": "reports/webcam/galleria/2026-11-14-tramonto-passo-del-muraglione.jpg",
    "data": "2026-11-14",
    "momento": "tramonto",
