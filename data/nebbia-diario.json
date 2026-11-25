@@ -3291,7 +3291,7 @@
   "2026-11-23": {
    "ora": "07:29",
    "dopo_alba": 11,
-   "nebbia": null,
+   "nebbia": false,
    "previsione_sera": {
     "v": 3,
     "scarto_min": 0.9,
@@ -3360,7 +3360,8 @@
    "luce": 119.6,
    "contrasto": 0.465,
    "contrasto_sfondo": 0.279,
-   "foto": "reports/nebbia/2026-11-23.jpg"
+   "foto": "reports/nebbia/2026-11-23.jpg",
+   "cielo": "sereno"
   },
   "2026-11-24": {
    "ora": "07:31",
