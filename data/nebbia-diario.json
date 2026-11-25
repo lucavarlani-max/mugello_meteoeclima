@@ -3512,17 +3512,17 @@
    "nebbia": null,
    "previsione_sera": {
     "v": 3,
-    "scarto_min": 0.2,
-    "vento_medio": 1.1,
-    "nuvole_medie": 89,
+    "scarto_min": 0.1,
+    "vento_medio": 1.2,
+    "nuvole_medie": 88,
     "ore_soglie": 0,
     "ore": 13,
     "alba": "07:22",
     "scarto_alba": 2.0,
-    "vento_alba": 1.4,
+    "vento_alba": 1.5,
     "dp_alba": 8.2,
-    "nuvole_alte": 83,
-    "nubi_basse_alba": 81,
+    "nuvole_alte": 80,
+    "nubi_basse_alba": 80,
     "ur_alba": 87,
     "suolo_alba": 0.347,
     "inv850_alba": -7.3,
@@ -3530,7 +3530,7 @@
     "pressione": 1005,
     "crossover": -0.8,
     "pioggia_24h": 12.2,
-    "emessa": "2026-11-25T15:09"
+    "emessa": "2026-11-25T16:45"
    }
   }
  }
