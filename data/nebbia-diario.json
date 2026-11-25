@@ -3434,6 +3434,8 @@
    "foto": "reports/nebbia/2026-11-24.jpg"
   },
   "2026-11-25": {
+   "ora": "07:32",
+   "dopo_alba": 11,
    "nebbia": null,
    "previsione_sera": {
     "v": 3,
@@ -3456,7 +3458,55 @@
     "crossover": 0.7,
     "pioggia_24h": 0.3,
     "emessa": "2026-11-25T04:03"
-   }
+   },
+   "termo_ora": "2026-11-25T07:20",
+   "tmin_borgo": 8.9,
+   "tmin_giovi": 5.2,
+   "inversione": -3.7,
+   "umidita_max": {
+    "TOS11000017": 86.0,
+    "TOS01000926": 98.0,
+    "TOS11000089": 100.0,
+    "TOS01000921": 86.0,
+    "TOS03001001": 99.0
+   },
+   "umidita_ora": {
+    "TOS11000017": 86.0,
+    "TOS01000926": 94.0,
+    "TOS11000089": 100.0,
+    "TOS01000921": 86.0,
+    "TOS03001001": 99.0
+   },
+   "vento_max": {
+    "TOS11000017": 1.2,
+    "TOS01000926": 1.1,
+    "TOS03001001": 7.3
+   },
+   "cfr_ora": "2026-11-25T07:15",
+   "rugiada_ora": 6.3,
+   "scarto_ora": 2.2,
+   "previsione": {
+    "v": 3,
+    "scarto_min": 0.4,
+    "vento_medio": 0.3,
+    "nuvole_medie": 100,
+    "ore_soglie": 0,
+    "ore": 13,
+    "alba": "07:21",
+    "scarto_alba": 0.4,
+    "vento_alba": 0.3,
+    "dp_alba": 8.5,
+    "ur_alba": 97,
+    "pressione": 1020,
+    "crossover": 0.2,
+    "pioggia_24h": 0.0
+   },
+   "hash": "961ba542d1ee2d0f",
+   "ferma": false,
+   "luce": 133.9,
+   "contrasto": 0.432,
+   "contrasto_sfondo": 0.218,
+   "foto": "reports/nebbia/2026-11-25.jpg"
   }
  }
 }
