@@ -3520,24 +3520,24 @@
    "previsione_sera": {
     "v": 3,
     "scarto_min": 0.1,
-    "vento_medio": 1.2,
-    "nuvole_medie": 88,
+    "vento_medio": 1.4,
+    "nuvole_medie": 96,
     "ore_soglie": 0,
     "ore": 13,
     "alba": "07:22",
-    "scarto_alba": 2.0,
-    "vento_alba": 1.5,
-    "dp_alba": 8.2,
-    "nuvole_alte": 80,
-    "nubi_basse_alba": 80,
-    "ur_alba": 87,
-    "suolo_alba": 0.347,
-    "inv850_alba": -7.3,
-    "blh_alba": 315,
+    "scarto_alba": 1.6,
+    "vento_alba": 1.4,
+    "dp_alba": 8.5,
+    "nuvole_alte": 88,
+    "nubi_basse_alba": 88,
+    "ur_alba": 90,
+    "suolo_alba": 0.344,
+    "inv850_alba": -7.8,
+    "blh_alba": 460,
     "pressione": 1005,
-    "crossover": -0.8,
-    "pioggia_24h": 12.2,
-    "emessa": "2026-11-25T16:45"
+    "crossover": -0.3,
+    "pioggia_24h": 8.5,
+    "emessa": "2026-11-25T23:29"
    }
   }
  }
