@@ -1,7 +1,112 @@
 {
  "testata": "Terra & Cielo",
- "aggiornato": "2026-11-20",
+ "aggiornato": "2026-11-25",
  "numeri": [
+  {
+   "data": "2026-11-25",
+   "apertura": {
+    "cat": "temporali",
+    "titolo": "Da stasera allerta gialla sul Mugello; intanto sul crinale piove: 22,6 mm alla Futa",
+    "testo": "Il Centro Funzionale ha emesso per il Mugello-Val di Sieve un'allerta gialla per rischio idrogeologico e idraulico del reticolo minore, dalle 18:00 di mercoledì 25 alle 16:00 di giovedì 26 novembre. La pioggia è già cominciata: fino alle 15 sono caduti 22,6 mm al Passo della Futa, 19,5 a Monte di Fò, 9,2 a Barco, 6,6 a Montegiovi e 4,8 a Bibbiana. Le temperature restano basse: massime di 7–8,5 °C sul crinale e 10,8 °C a Borgo San Lorenzo alle 14:55.",
+    "fonte": "Bollettino di valutazione delle criticità · Stazioni in montagna · Centro Funzionale Regione Toscana",
+    "url": "https://www.cfr.toscana.it/index.php?IDS=2&IDSS=76",
+    "foto": "fulmine"
+   },
+   "numero": {
+    "valore": "22,6 mm",
+    "testo": "La pioggia caduta fino alle 15 di mercoledì 25 novembre al Passo della Futa (963 m): la più abbondante fra le otto stazioni in montagna intorno al Mugello."
+   },
+   "storie": [
+    {
+     "cat": "mugello",
+     "titolo": "Prima dell'allerta i fiumi sono ancora bassi",
+     "testo": "Mercoledì 25 novembre, fra le 14:40 e le 15:30, la Sieve a Fornacina era a 0,71 metri, la Sieve a Bilancino a 0,92, la Carza a San Piero a Sieve a 1,20, il Santerno a Coniale a 0,81, la Sieve a Dicomano a 0,17 e il Lamone a Marradi a 0,28: tutti nella norma e lontani dalle soglie di attenzione (da 1,2 a 3,5 metri). Il quadro cambierà solo se la pioggia prevista fino a giovedì sarà intensa.",
+     "fonte": "Idrometri · Centro Funzionale Regione Toscana",
+     "url": "https://lucavarlani-max.github.io/mugello_meteoeclima/radar.html#fiumi"
+    }
+   ],
+   "rubriche": [
+    {
+     "tipo": "mugello",
+     "testo": "Mercoledì 25 novembre: giornata fredda e piovosa sul crinale, con massime di 7–8,5 °C e minime di 5–6,6 °C; a Borgo San Lorenzo 8,7 °C di minima e 10,8 °C alle 14:55. In serata e fino a giovedì pomeriggio vale l'allerta gialla.",
+     "fonte": "Stazioni in montagna · Serie di Borgo San Lorenzo"
+    },
+    {
+     "tipo": "almanacco",
+     "testo": "Oggi a Borgo San Lorenzo il Sole sorge alle 7:22 e tramonta alle 16:42, circa 9 ore e 20 minuti di luce, circa 1 minuto meno di ieri. La Luna, appena dopo il plenilunio, è illuminata per circa il 98%; l'ultimo quarto è all'inizio di dicembre."
+    }
+   ]
+  },
+  {
+   "data": "2026-11-24",
+   "apertura": {
+    "cat": "mugello",
+    "titolo": "Martedì freddo e quasi asciutto sul crinale: minima di 3,4 °C a Bibbiana",
+    "testo": "Martedì 24 novembre le temperature in montagna sono rimaste basse: massime fra 7,2 °C a Montegiovi e 11,7 a Bibbiana, minime fra 3,4 °C a Bibbiana e 5,6 a Monte di Fò. Piogge deboli (2,4 mm a Monte di Fò, 1,6 a Barco, 1,0 alla Futa) e vento calmo, con raffiche fino a 29 km/h al Passo del Giogo. A Borgo San Lorenzo 13,3 °C di massima e 5,7 di minima.",
+    "fonte": "Stazioni in montagna · Serie di Borgo San Lorenzo",
+    "url": "https://lucavarlani-max.github.io/mugello_meteoeclima/stazioni-montagna.html",
+    "foto": "bilancino"
+   },
+   "numero": {
+    "valore": "3,4 °C",
+    "testo": "La minima di martedì 24 novembre a Bibbiana (786 m), la più bassa fra le otto stazioni in montagna intorno al Mugello."
+   },
+   "storie": [
+    {
+     "cat": "cielo",
+     "titolo": "Oggi la Luna piena di novembre: la Superluna del Castoro alle 15:53",
+     "testo": "Il plenilunio di novembre cade oggi, martedì 24, alle 15:53 ora italiana (14:53 UTC). È una superluna, cioè una Luna piena vicina al perigeo, e porta il nome tradizionale di Luna del Castoro. Alle 15:53 la Luna è ancora sotto l'orizzonte: la si vede meglio dopo il tramonto del Sole, alle 16:43 a Borgo San Lorenzo.",
+     "fonte": "Star Walk · Moongiant",
+     "url": "https://starwalk.space/it/news/full-moon-november"
+    }
+   ],
+   "rubriche": [
+    {
+     "tipo": "mugello",
+     "testo": "Martedì 24 novembre: aria fredda, tempo quasi asciutto e vento debole sul crinale, con minime di 3,4–5,6 °C e massime di 7–12 °C; a Borgo San Lorenzo 5,7 °C di minima e 13,3 di massima.",
+     "fonte": "Stazioni in montagna · Serie di Borgo San Lorenzo"
+    },
+    {
+     "tipo": "almanacco",
+     "testo": "Oggi a Borgo San Lorenzo il Sole sorge alle 7:21 e tramonta alle 16:43, circa 9 ore e 21 minuti di luce, circa 2 minuti meno di ieri. La Luna è piena alle 15:53; la sera è l'occasione migliore per vederla alta nel cielo."
+    }
+   ]
+  },
+  {
+   "data": "2026-11-23",
+   "apertura": {
+    "cat": "mugello",
+    "titolo": "Domenica di pioggia sul crinale, 39 mm alla Futa; lunedì asciutto e più freddo",
+    "testo": "Domenica 22 novembre, con l'allerta gialla in vigore sul Mugello, le stazioni in montagna hanno raccolto 39,0 mm al Passo della Futa, 31,6 a Monte di Fò, 26,3 a Barco, 20,5 alla Consuma e 20,0 a Bibbiana; la minima è scesa a 3,6 °C alla Futa. Lunedì 23 è tornato il tempo asciutto (0,2 mm alla Futa), con massime fra 7 e 12 °C sul crinale e minime di 4–5 °C; a Borgo San Lorenzo 15,8 °C di massima e 4,7 di minima.",
+    "fonte": "Stazioni in montagna · Serie di Borgo San Lorenzo · Centro Funzionale Regione Toscana",
+    "url": "https://lucavarlani-max.github.io/mugello_meteoeclima/stazioni-montagna.html",
+    "foto": "bilancino"
+   },
+   "numero": {
+    "valore": "39,0 mm",
+    "testo": "La pioggia caduta domenica 22 novembre al Passo della Futa (963 m): la più abbondante fra le otto stazioni in montagna intorno al Mugello."
+   },
+   "storie": [
+    {
+     "cat": "mugello",
+     "titolo": "Dopo la pioggia di domenica i fiumi del Mugello restano bassi",
+     "testo": "Lunedì 23 novembre, fra le 13:45 e le 13:55, la Sieve a Bilancino era a 0,96 metri, la Carza a San Piero a Sieve a 1,28, la Sieve a Fornacina a 0,98, il Santerno a Coniale di Firenzuola a 0,88 e la Sieve a Dicomano a 0,39: tutti ben sotto le soglie di attenzione (da 2,5 a 3,5 metri per la Sieve) e con stato «normale».",
+     "fonte": "Idrometri · Centro Funzionale Regione Toscana",
+     "url": "https://lucavarlani-max.github.io/mugello_meteoeclima/radar.html#fiumi"
+    }
+   ],
+   "rubriche": [
+    {
+     "tipo": "mugello",
+     "testo": "Lunedì 23 novembre: giornata asciutta e fresca sul crinale, con minime di 4–5 °C, massime di 7–12 °C e vento debole; a Borgo San Lorenzo 4,7 °C di minima e 15,8 di massima.",
+     "fonte": "Stazioni in montagna · Serie di Borgo San Lorenzo"
+    },
+    {
+     "tipo": "almanacco",
+     "testo": "Oggi a Borgo San Lorenzo il Sole sorge alle 7:20 e tramonta alle 16:43, circa 9 ore e 23 minuti di luce, circa 2 minuti meno di ieri. La Luna è quasi piena, illuminata per circa il 97%; la Luna piena è domani, martedì 24 novembre."
+    }
+   ]
+  },
   {
    "data": "2026-11-20",
    "apertura": {
