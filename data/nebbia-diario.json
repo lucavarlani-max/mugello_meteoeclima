@@ -2989,7 +2989,7 @@
   "2026-11-19": {
    "ora": "07:24",
    "dopo_alba": 11,
-   "nebbia": null,
+   "nebbia": false,
    "previsione_sera": {
     "v": 3,
     "scarto_min": 2.7,
@@ -3059,7 +3059,8 @@
    "luce": 166.4,
    "contrasto": 0.31,
    "contrasto_sfondo": 0.124,
-   "foto": "reports/nebbia/2026-11-19.jpg"
+   "foto": "reports/nebbia/2026-11-19.jpg",
+   "cielo": "nuvoloso"
   },
   "2026-11-20": {
    "ora": "07:25",
