@@ -49,6 +49,10 @@ jobs:
       - name: Aggiorna allerta meteo
         run: python scripts/fetch_allerta.py
 
+      - name: Bollettino testuale del LaMMA (Toscana e Appennino Mugello) per la home
+        continue-on-error: true
+        run: python scripts/fetch_lamma.py
+
       - name: Aggiorna temperature Toscana (CFR)
         run: python scripts/fetch_termo.py
 
