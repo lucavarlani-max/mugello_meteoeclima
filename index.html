@@ -552,6 +552,71 @@
       <h2>Previsione per i comuni</h2>
       <span class="sec-hint" style="font-family:var(--mono);font-size:11.5px;color:var(--ink-faint)">tocca un comune per il dettaglio →</span>
     </div>
+    <details class="lm" id="lamma" hidden>
+      <summary><b>Bollettino</b><span id="lm-sum"></span><em id="lm-agg"></em></summary>
+      <div class="lm-in">
+        <div class="lm-tabs" id="lm-tabs" role="group" aria-label="Giorno del bollettino"></div>
+        <dl id="lm-dl"></dl>
+        <p class="lm-src">Testi del <a href="https://www.lamma.toscana.it/meteo/bollettini-meteo/toscana" target="_blank" rel="noopener">Consorzio LaMMA</a> (licenza CC BY), riportati senza modifiche: il bollettino è regionale, per tutta la Toscana; la riga «Appennino» è il <a href="https://www.lamma.toscana.it/meteo/bollettini-meteo/montagna" target="_blank" rel="noopener">bollettino montagna</a> per l'Appennino Mugello e Casentino<span id="lm-agg-m"></span>, con quota neve e zero termico dal più basso al più alto fra mattina, pomeriggio e sera.</p>
+      </div>
+    </details>
+    <style>
+      .lm{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);box-shadow:var(--shadow);margin:0 0 14px}
+      .lm summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px}
+      .lm summary::-webkit-details-marker{display:none}
+      .lm summary b{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--pine);background:var(--pine-tint);border-radius:6px;padding:2px 7px;white-space:nowrap}
+      .lm summary span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+      .lm summary em{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--ink-faint);white-space:nowrap}
+      .lm summary:after{content:"▾";color:var(--ink-faint)}
+      .lm[open] summary:after{content:"▴"}
+      .lm-in{padding:2px 14px 12px;border-top:1px solid var(--line-soft)}
+      .lm-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+      .lm-tabs button{font:inherit;font-size:12px;border:1px solid var(--line);background:none;border-radius:999px;padding:4px 11px;color:var(--ink-soft);cursor:pointer}
+      .lm-tabs button[aria-pressed=true]{background:var(--pine);border-color:var(--pine);color:#fff}
+      .lm dl{display:grid;grid-template-columns:110px 1fr;gap:5px 12px;margin:0;font-size:13.5px;line-height:1.45}
+      .lm dt{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint);padding-top:2px}
+      .lm dd{margin:0}
+      .lm-src{font-size:11.5px;color:var(--ink-faint);margin:10px 0 0;line-height:1.45}
+      .lm-src a{color:var(--pine)}
+      @media (max-width:760px){ .lm summary em{display:none} .lm dl{grid-template-columns:1fr;gap:2px} .lm dd{margin-bottom:6px} }
+    </style>
+    <script>
+    (function(){
+      var box=document.getElementById("lamma");
+      var e=function(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});};
+      var cap=function(s){return s.charAt(0).toUpperCase()+s.slice(1);};
+      var iso=function(d){return d.toLocaleDateString("sv-SE",{timeZone:"Europe/Rome"});};
+      var ora=function(a){return a?a.slice(11,16):"";};
+      fetch("./data/lamma.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(L){
+        var now=new Date(), oggi=iso(now), domani=iso(new Date(now.getTime()+864e5));
+        var T=L.toscana||{}, gg=(T.giorni||[]).filter(function(g){return g.data>=oggi;});
+        if(!gg.length) return;                       // bollettino vecchio: il riquadro resta nascosto
+        var M={}; ((L.montagna||{}).giorni||[]).forEach(function(g){M[g.data]=g;});
+        var nome=function(d){ if(d===oggi) return "Oggi"; if(d===domani) return "Domani";
+          return ["Domenica","Lunedì","Martedì","Mercoledì","Giovedì","Venerdì","Sabato"][new Date(d+"T12:00:00").getDay()]; };
+        var h=+now.toLocaleString("en-GB",{timeZone:"Europe/Rome",hour:"2-digit",hour12:false});
+        var sel=0; if(h>=15&&gg.length>1&&gg[0].data===oggi) sel=1;   // dal pomeriggio si guarda a domani
+        var rng=function(v){return v[0]===v[1]?v[0]+" m":v[0]+"–"+v[1]+" m";};
+        function mostra(i){
+          var g=gg[i], m=M[g.data], app="";
+          if(m){ app=cap(m.cielo); if(m.neve) app+=" Quota neve "+rng(m.neve)+"."; if(m.zero) app+=" Zero termico "+rng(m.zero)+".";
+            if(m.venti) app+=" Venti "+m.venti; if(m.fenomeni) app+=" "+cap(m.fenomeni); }
+          document.getElementById("lm-sum").innerHTML="<strong>"+e(nome(g.data))+":</strong> "+e(g.cielo);
+          document.getElementById("lm-dl").innerHTML="<dt>Cielo</dt><dd>"+e(cap(g.cielo))+"</dd>"
+            +(g.venti?"<dt>Venti</dt><dd>"+e(cap(g.venti))+"</dd>":"")
+            +(g.temperature?"<dt>Temperature</dt><dd>"+e(cap(g.temperature))+"</dd>":"")
+            +(app?"<dt>Appennino</dt><dd>"+e(app)+"</dd>":"");
+          [].forEach.call(document.querySelectorAll("#lm-tabs button"),function(b,j){b.setAttribute("aria-pressed",j===i?"true":"false");});
+        }
+        document.getElementById("lm-tabs").innerHTML=gg.map(function(g,i){return '<button type="button" data-i="'+i+'">'+e(nome(g.data))+"</button>";}).join("");
+        document.getElementById("lm-tabs").addEventListener("click",function(ev){var b=ev.target.closest("button"); if(b) mostra(+b.dataset.i);});
+        var giorno=function(a){return a&&a.slice(0,10)!==oggi?new Date(a.slice(0,10)+"T12:00:00").toLocaleDateString("it-IT",{day:"numeric",month:"short"})+" ":"";};
+        document.getElementById("lm-agg").textContent="LaMMA · "+giorno(T.agg)+ora(T.agg);
+        if(L.montagna&&L.montagna.agg) document.getElementById("lm-agg-m").textContent=" (aggiornato "+giorno(L.montagna.agg)+"ore "+ora(L.montagna.agg)+")";
+        mostra(sel); box.hidden=false;
+      }).catch(function(){});
+    })();
+    </script>
     <div class="comuni">
       <a class="comune" href="meteo-firenzuola.html"><span class="ci" id="c0-ico">🌦</span><div><div class="nm">Firenzuola</div><div class="mt">422 m · Appennino</div></div><div class="tt"><b id="c0-t">21°</b><s id="c0-sub">10° / 65%</s></div><span class="go">→</span></a>
       <a class="comune" href="meteo-palazzuolo-sul-senio.html"><span class="ci" id="c1-ico">⛈</span><div><div class="nm">Palazzuolo sul Senio</div><div class="mt">437 m · alta valle</div></div><div class="tt"><b id="c1-t">20°</b><s id="c1-sub">11° / 70%</s></div><span class="go">→</span></a>

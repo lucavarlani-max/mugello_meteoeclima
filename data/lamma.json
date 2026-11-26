@@ -1,0 +1,93 @@
+{
+ "agg": "2026-11-26T20:24+00:00",
+ "fonte": "Consorzio LaMMA (licenza CC BY)",
+ "link": {
+  "toscana": "https://www.lamma.toscana.it/meteo/bollettini-meteo/toscana",
+  "montagna": "https://www.lamma.toscana.it/meteo/bollettini-meteo/montagna"
+ },
+ "toscana": {
+  "agg": "2026-11-26T15:13",
+  "giorni": [
+   {
+    "data": "2026-11-26",
+    "cielo": "nuvoloso o molto nuvoloso con piogge e rovesci sparsi, più frequenti sulle zone centro-settentrionali. Deboli nevicate oltre i 1400-1500 metri sull'Appennino settentrionale.",
+    "venti": "di Libeccio moderati sulla costa, crinali e versanti orientali dell'Appennino. Deboli o al più moderati nell'interno.",
+    "temperature": "in calo."
+   },
+   {
+    "data": "2026-11-27",
+    "cielo": "residue isolate piogge tra la notte e la mattina sulle zone centro-meridionali; poi generale miglioramento.",
+    "venti": "deboli da nord-est in rinforzo dalla sera.",
+    "temperature": "in calo."
+   },
+   {
+    "data": "2026-11-28",
+    "cielo": "sereno o poco nuvoloso salvo addensamenti sulle zone interne in particolare a ridosso dell'Appennino.",
+    "venti": "moderati nord-orientali con rinforzi su rilievi e costa centro meridionale.",
+    "temperature": "in ulteriore lieve calo, più accentuato nelle massime."
+   },
+   {
+    "data": "2026-11-29",
+    "cielo": "sereno o poco nuvoloso con addensamenti sull'Appennino tosco-romagnolo.",
+    "venti": "moderati da nord, nord-est.",
+    "temperature": "minime in calo, massime stazionarie."
+   },
+   {
+    "data": "2026-11-30",
+    "cielo": "parzialmente nuvoloso o nuvoloso.",
+    "venti": "deboli da nord-est con raffiche sulla costa centro-meridionale.",
+    "temperature": "minime in calo nell'interno, massime stazionarie o in calo."
+   }
+  ]
+ },
+ "montagna": {
+  "zona": "Appennino Mugello e Casentino",
+  "agg": "2026-11-26T09:23",
+  "giorni": [
+   {
+    "data": "2026-11-26",
+    "cielo": "molto nuvoloso o coperto con precipitazioni di debole-moderata intensità. Neve sulle cime oltre 1500 m.",
+    "venti": "moderati dai quadranti occidentali.",
+    "temperature": "in calo.",
+    "fenomeni": "scarsa visibilità in quota.",
+    "zero": [
+     1700,
+     1800
+    ],
+    "neve": [
+     1500,
+     1600
+    ]
+   },
+   {
+    "data": "2026-11-27",
+    "cielo": "molto nuvoloso o coperto soprattutto sui versanti orientali.",
+    "venti": "deboli orientali.",
+    "temperature": "quasi stazionarie.",
+    "fenomeni": "scarsa visibilità in quota.",
+    "zero": [
+     1600,
+     1800
+    ],
+    "neve": [
+     1400,
+     1600
+    ]
+   },
+   {
+    "data": "2026-11-28",
+    "cielo": "nuvoloso.",
+    "venti": "moderati da nord est, forti in serata.",
+    "temperature": "in lieve calo.",
+    "zero": [
+     1100,
+     1200
+    ],
+    "neve": [
+     900,
+     1000
+    ]
+   }
+  ]
+ }
+}
