@@ -62,7 +62,7 @@ function draw(t){
   txt('MeteoGeek',W/2,820,110,'#fff','center',800,oa);txt("La prima gelata dell'autunno",W/2,900,44,'#6fd0a8','center',700,oa);
   txt('Borgo San Lorenzo e Firenzuola',W/2,970,34,'#9fb2c4','center',500,oa);
   txt('anno per anno, dal 1951',W/2,1020,34,'#9fb2c4','center',500,oa);
-  txt('Mugello Meteo & Clima',W/2,1200,46,'#fff','center',700,oa);txt('lucavarlani-max.github.io/mugello_meteoeclima',W/2,1260,28,'#9fb2c4','center',500,oa);
+  txt('Mugello Meteo & Clima',W/2,1200,46,'#fff','center',700,oa);txt('www.mugello-meteo.it',W/2,1260,28,'#9fb2c4','center',500,oa);
   txt('Dati: SIR Toscana · elaborazione L. Varlani',W/2,1780,24,'#6c8299','center',500,oa);}
 }
 fetch('dati.json').then(r=>r.json()).then(d=>{DATI=d;window.pronto=true;draw(0)});

@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 from email.utils import format_datetime
 from xml.sax.saxutils import escape as e
 
-BASE = "https://lucavarlani-max.github.io/mugello_meteoeclima/"
+BASE = "https://www.mugello-meteo.it/"
 MAX_NUMERI = 20
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 os.chdir(ROOT)

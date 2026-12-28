@@ -392,7 +392,7 @@ Per provare un PDF scaricato: `python scripts/fetch_allerta.py bollettino.pdf`.
 
 Sito già su GitHub Pages (Settings → Pages → branch `main` / root).
 Per aggiornare: sostituisci i file nel repo (upload web o `git push`).
-URL: `https://lucavarlani-max.github.io/mugello_meteoeclima/`
+URL: `https://www.mugello-meteo.it/`
 
 ## Note
 

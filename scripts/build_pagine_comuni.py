@@ -11,7 +11,7 @@ Uso: python scripts/build_pagine_comuni.py   (dalla radice del repository o da q
 import html, json, os, re
 from datetime import date
 
-BASE = "https://lucavarlani-max.github.io/mugello_meteoeclima/"
+BASE = "https://www.mugello-meteo.it/"
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 os.chdir(ROOT)
 

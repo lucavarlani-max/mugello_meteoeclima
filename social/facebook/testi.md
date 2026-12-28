@@ -12,7 +12,7 @@ Kit pronto per creare la pagina. Immagini in questa cartella:
 | Nome | Mugello Meteo & Clima |
 | Categoria | Sito web di meteo (in alternativa: «Sito web di notizie e media», «Scienza») |
 | Nome utente (@) | `mugellometeoeclima` (alternative: `mugellometeo.clima`, `meteoclimamugello`) |
-| Sito web | https://lucavarlani-max.github.io/mugello_meteoeclima/?utm_source=facebook&utm_medium=social&utm_campaign=pagina |
+| Sito web | https://www.mugello-meteo.it/?utm_source=facebook&utm_medium=social&utm_campaign=pagina |
 | Località | Mugello, Toscana (meglio non indicare un indirizzo privato) |
 | Pulsante d'azione | «Visita il sito web» → stesso link del sito |
 
@@ -37,7 +37,7 @@ Kit pronto per creare la pagina. Immagini in questa cartella:
 > nebbie, proverbi.
 >
 > Tutti i dati, aggiornati in tempo reale, sono sul sito:
-> 👉 https://lucavarlani-max.github.io/mugello_meteoeclima/?utm_source=facebook&utm_medium=social&utm_campaign=lancio
+> 👉 https://www.mugello-meteo.it/?utm_source=facebook&utm_medium=social&utm_campaign=lancio
 >
 > Barberino, Borgo San Lorenzo, Dicomano, Firenzuola, Londa, Marradi, Palazzuolo sul Senio, San Godenzo,
 > Scarperia e San Piero, Vicchio: c'è il vostro comune. Segnalazioni e foto del tempo sono benvenute nei commenti!

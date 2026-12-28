@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Rigenera sitemap.xml dalle pagine HTML pubblicate (esclude quelle con noindex o di servizio)."""
 import glob, os, re, subprocess
-BASE = "https://lucavarlani-max.github.io/mugello_meteoeclima/"
+BASE = "https://www.mugello-meteo.it/"
 SKIP = {"index_1.html", "fb-post.html", "geek-modello.html", "comune.html"}
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 os.chdir(root)
