@@ -317,7 +317,7 @@
     const lines=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Mugello Meteo & Clima//Effemeridi//IT","CALSCALE:GREGORIAN","BEGIN:VEVENT",
       `UID:${uid}`,`DTSTAMP:${stamp}`,start,end,
       `SUMMARY:${icsEsc(e.nome)}`,`DESCRIPTION:${icsEsc(e.nota+" · "+dove+" · Mugello Meteo & Clima")}`,
-      `LOCATION:${icsEsc(dove+", Mugello")}`,"URL:https://lucavarlani-max.github.io/mugello_meteoeclima/effemeridi.html","END:VEVENT","END:VCALENDAR"];
+      `LOCATION:${icsEsc(dove+", Mugello")}`,"URL:https://www.mugello-meteo.it/effemeridi.html","END:VEVENT","END:VCALENDAR"];
     const blob=new Blob([lines.join("\r\n")+"\r\n"],{type:"text/calendar;charset=utf-8"});
     const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=`mugello-${slug}.ics`;document.body.appendChild(a);a.click();
     setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},1000);

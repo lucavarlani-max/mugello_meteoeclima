@@ -29,7 +29,7 @@ if(nuovo!==html){fs.writeFileSync(htmlPath,nuovo,'utf8');cambiato=true;}
 
 const sitemapPath=path.join(root,'sitemap.xml');
 let sitemap=fs.readFileSync(sitemapPath,'utf8');
-const smRe=/(<loc>https:\/\/lucavarlani-max\.github\.io\/mugello_meteoeclima\/effemeridi\.html<\/loc><lastmod>)\d{4}-\d{2}-\d{2}(<\/lastmod>)/;
+const smRe=/(<loc>https:\/\/www\.mugello-meteo\.it\/effemeridi\.html<\/loc><lastmod>)\d{4}-\d{2}-\d{2}(<\/lastmod>)/;
 if(!smRe.test(sitemap)){console.error('URL effemeridi non trovato in sitemap.xml');process.exit(1);}
 const sitemapNuovo=sitemap.replace(smRe,`$1${iso}$2`);
 if(sitemapNuovo!==sitemap){fs.writeFileSync(sitemapPath,sitemapNuovo,'utf8');cambiato=true;}

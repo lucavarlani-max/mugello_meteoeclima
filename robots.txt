@@ -4,4 +4,4 @@ Disallow: /index_1.html
 Disallow: /fb-post.html
 Disallow: /geek-modello.html
 
-Sitemap: https://lucavarlani-max.github.io/mugello_meteoeclima/sitemap.xml
+Sitemap: https://www.mugello-meteo.it/sitemap.xml
