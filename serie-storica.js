@@ -124,7 +124,7 @@
       tip:(x,v,a)=>`<b>${per.lab} ${x}</b><br>Temperatura ${vv} <b>${f1(v)}°C</b>`+(v!=null?`<br><span class="m">${sg(v-base)}° sul 1961–90${a!=null?" · media 21 anni "+f1(a)+"°":""}</span>`:"")});
     const EP=C.epoche;
     $("ep-title").textContent=`${per.lab}: temperatura ${vv} per epoca`;
-    $("ep").innerHTML=`<thead><tr><th>Periodo</th><th>Media</th><th>Più caldo</th><th>Più freddo</th></tr></thead><tbody>`+EP.map(([a,b])=>{const v=pts.filter(p=>p[0]>=a&&p[0]<=b&&p[1]!=null);const mx=v.reduce((p,q)=>q[1]>p[1]?q:p),mn=v.reduce((p,q)=>q[1]<p[1]?q:p);
+    $("ep").innerHTML=`<thead><tr><th>Periodo</th><th>Media</th><th>Più caldo</th><th>Più freddo</th></tr></thead><tbody>`+EP.map(([a,b])=>{const v=pts.filter(p=>p[0]>=a&&p[0]<=b&&p[1]!=null);if(!v.length)return `<tr><td>${a}–${b}</td><td class="v">—</td><td>—</td><td>—</td></tr>`;const mx=v.reduce((p,q)=>q[1]>p[1]?q:p),mn=v.reduce((p,q)=>q[1]<p[1]?q:p);
       return `<tr><td>${a}–${b}</td><td class="v">${f1(mean(v.map(p=>p[1])))}°</td><td>${f1(mx[1])}° <span class="m">(${mx[0]})</span></td><td>${f1(mn[1])}° <span class="m">(${mn[0]})</span></td></tr>`;}).join("")+"</tbody>";
     const s=pts.filter(p=>p[1]!=null).sort((a,b)=>b[1]-a[1]), top=s.slice(0,5), bot=s.slice(-5).reverse();
     $("rk").innerHTML=`<thead><tr><th></th><th>Più caldi</th><th></th><th>Più freddi</th><th></th></tr></thead><tbody>`+top.map((p,i)=>`<tr><td class="rank">${i+1}</td><td>${p[0]}</td><td class="v up">${f1(p[1])}°</td><td>${bot[i][0]}</td><td class="v down">${f1(bot[i][1])}°</td></tr>`).join("")+"</tbody>";

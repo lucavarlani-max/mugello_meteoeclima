@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hohenpeißenberg 1781–2026 · Serie storiche · Mugello Meteo & Clima</title>
+<meta name="description" content="Il più antico osservatorio di montagna del mondo, in Baviera: temperature giornaliere dal 1781 (dati DWD). Riscaldamento, stagioni, giorni di gelo, pioggia, neve, record e il meteo di ogni giorno.">
+<link rel="canonical" href="https://lucavarlani-max.github.io/mugello_meteoeclima/hohenpeissenberg.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mugello Meteo &amp; Clima">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Hohenpeißenberg, il clima dal 1781 in un osservatorio di montagna">
+<meta property="og:description" content="Temperature giornaliere dal 1781 sul monte Hohenpeißenberg, in Baviera: riscaldamento, stagioni, gelo, pioggia, neve, record e il meteo di ogni giorno.">
+<meta property="og:url" content="https://lucavarlani-max.github.io/mugello_meteoeclima/hohenpeissenberg.html">
+<meta property="og:image" content="https://lucavarlani-max.github.io/mugello_meteoeclima/og-image.jpg">
+<meta property="og:image:secure_url" content="https://lucavarlani-max.github.io/mugello_meteoeclima/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Il lago di Bilancino e la vallata del Mugello visti dall'alto">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="serie-storica.css">
+<script src="analytics.js" defer></script>
+<script src="menu.js" defer></script>
+</head>
+<body>
+  <div class="top"><div class="wrap">
+    <a class="back" href="serie-storiche.html">← Serie storiche</a>
+    <span class="brand">Mugello <b>Meteo &amp; Clima</b></span>
+  </div></div>
+
+  <main class="wrap">
+    <div class="crumb"><a href="index.html">Home</a> / <a href="serie-storiche.html">Serie storiche</a> / Hohenpeißenberg</div>
+    <header class="head">
+      <div class="eyebrow">Stazione centenaria · dal 1781</div>
+      <h1>Hohenpeißenberg, 1781–2026</h1>
+      <p class="lead">Sul monte Hohenpeißenberg, in Alta Baviera, a quasi mille metri davanti alle Alpi, si misura il tempo dal 1781: è il più antico osservatorio di montagna del mondo, oggi del Servizio meteorologico tedesco (DWD), e fa parte delle stazioni centenarie riconosciute dall'Organizzazione Meteorologica Mondiale. <span id="lead-n"></span></p>
+      <figure class="foto-testa">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Meteorologisches_Observatorium_Hohenpei%C3%9Fenberg_2024_02.jpg?width=1280" alt="L'Osservatorio meteorologico di Hohenpeißenberg, in Baviera" width="1000" height="667" loading="eager">
+        <figcaption>L'Osservatorio meteorologico di Hohenpeißenberg. Foto: Wikitarisch, <a href="https://commons.wikimedia.org/wiki/File:Meteorologisches_Observatorium_Hohenpei%C3%9Fenberg_2024_02.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, CC BY 4.0.</figcaption>
+      </figure>
+      <div class="tiles" id="tiles"><div class="loading">Carico i dati…</div></div>
+    </header>
+
+    <section>
+      <div class="sh"><h2>Due secoli e mezzo in una striscia</h2><span class="src">anomalia della temperatura media annua rispetto al 1961–1990</span></div>
+      <p class="sub">Ogni riga verticale è un anno: blu più freddo, rosso più caldo della media 1961–1990. Passa sopra per leggere il valore. Gli spazi vuoti sono anni senza misure.</p>
+      <div class="card">
+        <div class="stripes" id="stripes"></div>
+        <div class="axis-y" id="stripes-ax"></div>
+        <div class="scale"><span>−2 °C</span><i></i><span>+2 °C</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sh"><h2>Temperatura anno per anno</h2><span class="src">media mobile su 21 anni</span></div>
+      <p class="sub">La temperatura media parte dal 1781; massime e minime, e quindi anche i giorni di gelo e di caldo, dal 1879.</p>
+      <div class="card">
+        <div class="ctrl">
+          <div class="seg" id="seg-var" role="group" aria-label="Variabile">
+            <button data-v="tm" aria-pressed="true">Media</button><button data-v="tx" aria-pressed="false">Massime</button><button data-v="tn" aria-pressed="false">Minime</button>
+          </div>
+        </div>
+        <div class="legend"><span><i style="background:var(--ctx)"></i>Valore dell'anno</span><span><i class="th" style="background:var(--amber)"></i>Media mobile 21 anni</span><span><i class="dash"></i>Media 1961–1990</span></div>
+        <div class="chart" id="ch-year"></div>
+        <p class="note" id="trend-note"></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="sh"><h2>Mese per mese, stagione per stagione</h2><span class="src">scegli il periodo</span></div>
+      <div class="two">
+        <div class="card">
+          <div class="ctrl">
+            <select id="sel-per" aria-label="Periodo"></select>
+            <div class="seg" id="seg-mvar" role="group" aria-label="Variabile">
+              <button data-v="tm" aria-pressed="true">Media</button><button data-v="tx" aria-pressed="false">Massime</button><button data-v="tn" aria-pressed="false">Minime</button>
+            </div>
+          </div>
+          <div class="legend"><span><i style="background:var(--ctx)"></i>Valore dell'anno</span><span><i class="th" style="background:var(--amber)"></i>Media mobile 21 anni</span><span><i class="dash"></i>Media 1961–1990</span></div>
+          <div class="chart" id="ch-month"></div>
+        </div>
+        <div class="card">
+          <h3 id="ep-title">Per epoca</h3>
+          <div class="tbl"><table id="ep"></table></div>
+          <h3 style="margin-top:16px">I più caldi e i più freddi</h3>
+          <div class="tbl"><table id="rk"></table></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sh"><h2>Giorni estremi</h2><span class="src">conteggio per anno · media mobile 11 anni</span></div>
+      <div class="card">
+        <div class="ctrl">
+          <div class="seg" id="seg-ex" role="group" aria-label="Indicatore">
+            <button data-v="c30" aria-pressed="false">Giorni ≥ 30 °C</button><button data-v="c35" aria-pressed="false">Giorni ≥ 35 °C</button><button data-v="tr20" aria-pressed="false">Notti tropicali</button><button data-v="g0" aria-pressed="true">Giorni di gelo</button>
+          </div>
+        </div>
+        <div class="legend"><span><i class="th" style="background:var(--ctx)"></i>Giorni nell'anno</span><span><i class="th" id="ex-leg" style="background:var(--amber)"></i>Media mobile 11 anni</span></div>
+        <div class="chart" id="ch-ex"></div>
+        <p class="note" id="ex-note"></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="sh"><h2>Precipitazioni</h2><span class="src">dal 1879 · totale annuo e media mobile 11 anni</span></div>
+      <div class="two">
+        <div class="card">
+          <div class="legend"><span><i class="th" style="background:color-mix(in srgb,var(--sky) 45%,var(--panel))"></i>Totale dell'anno</span><span><i class="th" style="background:var(--sky)"></i>Media mobile 11 anni</span></div>
+          <div class="chart" id="ch-prec"></div>
+        </div>
+        <div class="card">
+          <h3>Il clima mese per mese</h3>
+          <div class="tbl"><table id="norm"></table></div>
+          <p class="note">Medie mensili nei due trentenni di riferimento; la differenza mostra quanto è cambiato.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sec-neve-suolo" hidden>
+      <div class="sh"><h2>Neve al suolo</h2><span class="src">manto massimo per stagione invernale (luglio–giugno) · dal 1937/38</span></div>
+      <p class="sub">Non è la neve caduta: è l'altezza della neve rimasta a terra il giorno della misura (dati DWD). Le stagioni complete partono dal 1937/38; i record giornalieri comprendono anche le misure più sparse dal 1901.</p>
+      <div class="two">
+        <div class="card">
+          <div class="legend"><span><i class="th" style="background:color-mix(in srgb,var(--sky) 45%,var(--panel))"></i>Manto massimo della stagione</span><span><i class="th" style="background:var(--sky)"></i>Media mobile 11 stagioni</span><span><i class="dash"></i>Media 1991–2020</span></div>
+          <div class="chart" id="ch-neve-suolo"></div>
+          <p class="note" id="neve-suolo-note"></p>
+        </div>
+        <div class="card">
+          <h3>❄️ I manti più alti mai misurati</h3><table id="r-neve-suolo"></table>
+          <h3 style="margin-top:16px">Le stagioni con più neve al suolo</h3><table id="r-stag-suolo"></table>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sh"><h2>I record</h2><span class="src">media dal 1781, massime, minime e pioggia dal 1879</span></div>
+      <div class="three">
+        <div class="card"><h3>🔥 I giorni più caldi</h3><table id="r-tx"></table></div>
+        <div class="card"><h3>🧊 I giorni più freddi</h3><table id="r-tn"></table></div>
+        <div class="card"><h3>🌧️ I giorni più piovosi</h3><table id="r-p"></table></div>
+      </div>
+    </section>
+
+    <section class="day">
+      <div class="sh"><h2>Un giorno nella storia</h2><span class="src">scegli una data</span></div>
+      <div class="card">
+        <div class="pick">
+          <select id="d-day" aria-label="Giorno"></select>
+          <select id="d-mon" aria-label="Mese"></select>
+          <label>anno <input type="number" id="d-year" min="1781" max="2026" style="width:90px" aria-label="Anno"></label>
+          <button class="btn" id="d-go" type="button">Mostra</button>
+        </div>
+        <div class="res" id="d-res"><span class="loading">Scegli giorno e mese: vedi come è andato quel giorno in tutti gli anni dal 1781.</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sh"><h2>Dati e metodo</h2></div>
+      <div class="card">
+        <ul class="note">
+          <li><b>Fonte:</b> Deutscher Wetterdienst (DWD), <a href="https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/" target="_blank" rel="noopener">Climate Data Center</a>, stazione 02290 «Hohenpeißenberg» (47,80° N, 11,01° E, 977 m), licenza CC BY 4.0. Dati giornalieri dal 1° gennaio 1781 al 29 dicembre 2026; gli ultimi mesi non hanno ancora il controllo di qualità definitivo.</li>
+          <li>La temperatura media è quella giornaliera del DWD, disponibile dal 1781; massime, minime e pioggia partono dal 1879. Non ci sono dati per il 1787, 1793, 1799, 1811 e 1812. Un mese è considerato con almeno 25 giorni validi, un anno con almeno 330: il 2026, a cui mancano gli ultimi due giorni, è quindi incluso in via provvisoria.</li>
+          <li>Il modo di calcolare la media è cambiato nel tempo (orari di lettura diversi fino al 1878, dal 1879 al 1900, dal 1901 e, dal 2001, medie orarie). Per il 1781–1850 il DWD ha già corretto la deriva del primo termometro. I confronti tra epoche lontane vanno letti come indicativi.</li>
+          <li>Neve: altezza del manto (non neve caduta), manto massimo per stagione, solo per le stagioni con almeno 140 giorni di misure tra novembre e marzo.</li>
+          <li>Anomalie calcolate rispetto al trentennio 1961–1990; normali climatiche 1961–1990 e 1991–2020.</li>
+        </ul>
+        <p style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn ghost" href="data/serie/hohenpeissenberg.csv" download>⬇ Serie giornaliera (CSV)</a>
+          <a class="btn ghost" href="data/serie/hohenpeissenberg.json" download>⬇ Aggregati annuali e mensili (JSON)</a>
+        </p>
+        <p class="note">Dati Deutscher Wetterdienst · elaborazioni L. Varlani.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot"><div class="wrap">Mugello Meteo &amp; Clima · <a href="serie-storiche.html">serie storiche</a> · <a href="index.html">torna alla home</a></div></footer>
+
+<script>
+window.SERIE={slug:"hohenpeissenberg",nome:"Hohenpeißenberg",citta:"Hohenpeißenberg",luogo:"a Hohenpeißenberg",precNome:"Precipitazioni",
+  early:[1781,1850],epoche:[[1781,1849],[1850,1899],[1900,1949],[1950,1999],[2000,2026]],tacche:[[1850,1950],[1800,1850,1900,1950,2000]],ex:"g0"};
+</script>
+<script src="serie-storica.js"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('./sw.js').catch(function(){});});}</script>
+</body>
+</html>
