@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clima di Colle San Bernardo: quasi 39 anni di dati dal 1988 | Mugello Meteo</title>
+<meta name="description" content="Quasi 39 anni di osservazioni giornaliere al Colle San Bernardo, sulle Alpi Liguri: riscaldamento, stagioni, giorni estremi, pioggia, record e meteo di ogni giorno.">
+<link rel="canonical" href="https://lucavarlani-max.github.io/mugello_meteoeclima/colle-san-bernardo.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mugello Meteo &amp; Clima">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Clima di Colle San Bernardo: quasi 39 anni di dati dal 1988 | Mugello Meteo">
+<meta property="og:description" content="Quasi 39 anni di osservazioni giornaliere al Colle San Bernardo, sulle Alpi Liguri: riscaldamento, stagioni, giorni estremi, pioggia, record e meteo di ogni giorno.">
+<meta property="og:url" content="https://lucavarlani-max.github.io/mugello_meteoeclima/colle-san-bernardo.html">
+<meta property="og:image" content="https://lucavarlani-max.github.io/mugello_meteoeclima/og-image.jpg">
+<meta property="og:image:secure_url" content="https://lucavarlani-max.github.io/mugello_meteoeclima/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Il lago di Bilancino e la vallata del Mugello visti dall'alto">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="serie-storica.css">
+<script src="analytics.js" defer></script>
+<script src="menu.js" defer></script>
+</head>
+<body>
+  <div class="top"><div class="wrap">
+    <a class="back" href="serie-storiche.html">← Serie storiche</a>
+    <span class="brand">Mugello <b>Meteo &amp; Clima</b></span>
+  </div></div>
+
+  <main class="wrap">
+    <div class="crumb"><a href="index.html">Home</a> / <a href="serie-storiche.html">Serie storiche</a> / Colle San Bernardo</div>
+    <header class="head">
+      <div class="eyebrow">Serie storica · dal 1988</div>
+      <h1>Colle San Bernardo, 1988–2026</h1>
+      <p class="lead">Al Colle San Bernardo, un valico a 957 m sulle Alpi Liguri tra Garessio (CN) e la costa di Albenga, una stazione meteo misura temperatura e pioggia ogni giorno dal 10 marzo 1988: quasi 39 anni, quasi sempre con dati completi. L'ente che gestisce la stazione non è indicato nell'archivio a disposizione: i dati sono quelli di un'esportazione, nel formato usato dalle reti meteo regionali italiane, fornita a questo sito. <span id="lead-n"></span></p>
+      <div class="tiles" id="tiles"><div class="loading">Carico i dati…</div></div>
+    </header>
+
+    <section>
+      <div class="sh"><h2>Quasi 39 anni in una striscia</h2><span class="src">anomalia della temperatura media annua rispetto al 1961–1990</span></div>
+      <p class="sub">Ogni riga verticale è un anno: blu più freddo, rosso più caldo della media 1961–1990. Passa sopra per leggere il valore. Nei primi anni la media di riferimento si basa su pochissimi dati (vedi "Dati e metodo").</p>
+      <div class="card">
+        <div class="stripes" id="stripes"></div>
+        <div class="axis-y" id="stripes-ax"></div>
+        <div class="scale"><span>−2 °C</span><i></i><span>+2 °C</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sh"><h2>Temperatura anno per anno</h2><span class="src">media mobile su 21 anni</span></div>
+      <div class="card">
+        <div class="ctrl">
+          <div class="seg" id="seg-var" role="group" aria-label="Variabile">
+            <button data-v="tm" aria-pressed="true">Media</button><button data-v="tx" aria-pressed="false">Massime</button><button data-v="tn" aria-pressed="false">Minime</button>
+          </div>
+        </div>
+        <div class="legend"><span><i style="background:var(--ctx)"></i>Valore dell'anno</span><span><i class="th" style="background:var(--amber)"></i>Media mobile 21 anni</span><span><i class="dash"></i>Media 1961–1990</span></div>
+        <div class="chart" id="ch-year"></div>
+        <p class="note" id="trend-note"></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="sh"><h2>Mese per mese, stagione per stagione</h2><span class="src">scegli il periodo</span></div>
+      <div class="two">
+        <div class="card">
+          <div class="ctrl">
+            <select id="sel-per" aria-label="Periodo"></select>
+            <div class="seg" id="seg-mvar" role="group" aria-label="Variabile">
+              <button data-v="tm" aria-pressed="true">Media</button><button data-v="tx" aria-pressed="false">Massime</button><button data-v="tn" aria-pressed="false">Minime</button>
+            </div>
+          </div>
+          <div class="legend"><span><i style="background:var(--ctx)"></i>Valore dell'anno</span><span><i class="th" style="background:var(--amber)"></i>Media mobile 21 anni</span><span><i class="dash"></i>Media 1961–1990</span></div>
+          <div class="chart" id="ch-month"></div>
+        </div>
+        <div class="card">
+          <h3 id="ep-title">Per epoca</h3>
+          <div class="tbl"><table id="ep"></table></div>
+          <h3 style="margin-top:16px">I più caldi e i più freddi</h3>
+          <div class="tbl"><table id="rk"></table></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sh"><h2>Giorni estremi</h2><span class="src">conteggio per anno · media mobile 11 anni</span></div>
+      <div class="card">
+        <div class="ctrl">
+          <div class="seg" id="seg-ex" role="group" aria-label="Indicatore">
+            <button data-v="c30" aria-pressed="false">Giorni ≥ 30 °C</button><button data-v="c35" aria-pressed="false">Giorni ≥ 35 °C</button><button data-v="tr20" aria-pressed="false">Notti tropicali</button><button data-v="g0" aria-pressed="true">Giorni di gelo</button>
+          </div>
+        </div>
+        <div class="legend"><span><i class="th" style="background:var(--ctx)"></i>Giorni nell'anno</span><span><i class="th" id="ex-leg" style="background:var(--amber)"></i>Media mobile 11 anni</span></div>
+        <div class="chart" id="ch-ex"></div>
+        <p class="note" id="ex-note"></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="sh"><h2>Pioggia</h2><span class="src">dal 1988 · totale annuo e media mobile 11 anni</span></div>
+      <div class="two">
+        <div class="card">
+          <div class="legend"><span><i class="th" style="background:color-mix(in srgb,var(--sky) 45%,var(--panel))"></i>Totale dell'anno</span><span><i class="th" style="background:var(--sky)"></i>Media mobile 11 anni</span></div>
+          <div class="chart" id="ch-prec"></div>
+        </div>
+        <div class="card">
+          <h3>Il clima mese per mese</h3>
+          <div class="tbl"><table id="norm"></table></div>
+          <p class="note">Medie mensili nei due trentenni di riferimento; la differenza mostra quanto è cambiato. Il trentennio 1961–1990 qui si basa solo sugli anni 1988–1990.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sh"><h2>I record</h2><span class="src">valori giornalieri 1988–2026</span></div>
+      <div class="three">
+        <div class="card"><h3>🔥 I giorni più caldi</h3><table id="r-tx"></table></div>
+        <div class="card"><h3>🧊 I giorni più freddi</h3><table id="r-tn"></table></div>
+        <div class="card"><h3>🌧️ I giorni più piovosi</h3><table id="r-p"></table></div>
+      </div>
+    </section>
+
+    <section class="day">
+      <div class="sh"><h2>Un giorno nella storia</h2><span class="src">scegli una data</span></div>
+      <div class="card">
+        <div class="pick">
+          <select id="d-day" aria-label="Giorno"></select>
+          <select id="d-mon" aria-label="Mese"></select>
+          <label>anno <input type="number" id="d-year" min="1988" max="2026" style="width:90px" aria-label="Anno"></label>
+          <button class="btn" id="d-go" type="button">Mostra</button>
+        </div>
+        <div class="res" id="d-res"><span class="loading">Scegli giorno e mese: vedi come è andato quel giorno in tutti gli anni dal 1988.</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sh"><h2>Dati e metodo</h2></div>
+      <div class="card">
+        <ul class="note">
+          <li><b>Fonte:</b> un'esportazione dati fornita a questo sito, nello stesso formato a 22 colonne usato dalle reti meteo regionali italiane (le stesse colonne, ad esempio, della rete SIR Toscana). L'archivio non indica quale ente gestisce la stazione, quindi qui non ne viene attribuita la gestione a nessuna agenzia specifica.</li>
+          <li><b>Dove si trova:</b> il nome "Colle San Bernardo" corrisponde con buona probabilità al valico stradale di 957 m tra Garessio (provincia di Cuneo) e la costa ligure di Albenga, sulle Alpi Liguri — ma l'identificazione non è stata confermata su un archivio ufficiale (es. ARPA Piemonte) e va quindi considerata indicativa, non certa.</li>
+          <li>Dati giornalieri dal 10 marzo 1988 al 30 novembre 2026: nessuna data manca nel calendario di questo intervallo, ma non tutti i giorni hanno temperatura o pioggia misurate (il 96% circa dei giorni ha sia massima sia minima, il 98% circa ha la pioggia). I codici di qualità dei dati originali distinguono le misure più recenti, non ancora validate, da quelle storiche già controllate.</li>
+          <li>Temperatura media = (massima + minima) / 2. Un mese è considerato con almeno 25 giorni validi; per gli anni di solito ne servono almeno 330, ma qui la soglia è stata abbassata a 250 per includere anche il 1988 (iniziato il 10 marzo), il 1989 e il 1990 — altrimenti la media di riferimento 1961–1990, usata in questa pagina per tutte le anomalie, non avrebbe alcun anno disponibile. Con solo un triennio a disposizione in quella finestra, i confronti di questa pagina con il 1961–1990 sono meno solidi che nelle altre serie storiche del sito.</li>
+          <li>Anomalie calcolate rispetto al trentennio 1961–1990 (qui solo 1988–1990); normali climatiche 1961–1990 e 1991–2020.</li>
+        </ul>
+        <p style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn ghost" href="data/serie/colle-san-bernardo.csv" download>⬇ Serie giornaliera (CSV)</a>
+          <a class="btn ghost" href="data/serie/colle-san-bernardo.json" download>⬇ Aggregati annuali e mensili (JSON)</a>
+        </p>
+        <p class="note">Dati forniti a questo sito · elaborazioni L. Varlani.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot"><div class="wrap">Mugello Meteo &amp; Clima · <a href="serie-storiche.html">serie storiche</a> · <a href="index.html">torna alla home</a></div></footer>
+
+<script>
+window.SERIE={slug:"colle-san-bernardo",nome:"Colle San Bernardo",citta:"Colle San Bernardo",luogo:"al Colle San Bernardo",
+  early:[1988,2007],epoche:[[1988,1999],[2000,2012],[2013,2025]],tacche:[[2010],[1990,2000,2010,2020]],ex:"g0"};
+</script>
+<script src="serie-storica.js"></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('./sw.js').catch(function(){});});}</script>
+</body>
+</html>
