@@ -1,5 +1,5 @@
 /* Mugello Meteo & Clima - service worker */
-const CACHE = 'mmc-v113';
+const CACHE = 'mmc-v114';
 const SHELL = [
   './',
   './index.html',
@@ -73,6 +73,7 @@ const SHELL = [
   './domodossola.html',
   './sodankyla.html',
   './hohenpeissenberg.html',
+  './colle-san-bernardo.html',
   './palermo.html',
   './webcam.html',
   './webcam-panomax.html',
